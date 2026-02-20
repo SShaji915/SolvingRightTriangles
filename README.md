@@ -12,7 +12,7 @@ This project implements the Pythagorean theorem (a^2 + b^2 = c^2) to solve for u
 - Solve for leg a: Calculate side a when hypotenuse and side b are known
 - Solve for leg b: Calculate side b when hypotenuse and side a are known
 
-##Improvements
+## Improvements
 
 - Add some sort of validation to prevent impossible triangle values.
 - Include an error message, to prevent negative values.
